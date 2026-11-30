@@ -10,7 +10,7 @@ Live playground: <https://edaplayground.com/x/MRXx>
 ## Directory structure
 
 ```
-ahb-apb-bridge-uvm/
+AHB_TO_APB_BRIDGE/
 ├── rtl/
 │   └── gen_ahb_slvif.sv          # DUT: generic AHB slave interface / AHB-to-APB bridge
 ├── tb/

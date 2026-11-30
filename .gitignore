@@ -1,0 +1,15 @@
+# simulator outputs
+simv*
+csrc/
+*.daidir/
+ucli.key
+vc_hdrs.h
+*.log
+*.vcd
+*.vpd
+*.fsdb
+*.acdb
+work/
+library.cfg
+dataset.asdb
+cov.txt

@@ -60,7 +60,7 @@ class ahb_driver extends uvm_driver#(ahb_sequence_item);
     //        length=1;
     //   else if(seq_item.hburst==1)
     //       length=2;
-    if (seq_item.hburst==3)
+    if (seq_item.hburst==3)  //due to design supports only hburst==3 ,enabling this only 
       length=4;
     //     else if (seq_item.hburst==5)
     //      length=8;

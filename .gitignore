@@ -13,3 +13,9 @@ work/
 library.cfg
 dataset.asdb
 cov.txt
+
+# editor files
+*~
+*.un~
+*.swp
+*.swo

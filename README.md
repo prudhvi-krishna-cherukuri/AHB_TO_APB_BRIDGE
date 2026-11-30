@@ -123,7 +123,3 @@ UVM_FATAL :    0
   occurrence), not on every cycle.
 - RETRY / ERROR responses are supported by the DUT but not exercised
   (`retry_enable = 0`, `xfer_error_access = 0`).
-
-
-
-##adding a comment
